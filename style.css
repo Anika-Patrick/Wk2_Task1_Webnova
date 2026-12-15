@@ -217,7 +217,9 @@ body.dark {
     letter-spacing: -2px;
 }
 
+
 .hero h1 span,
+.page-hero h1 span,
 .section-heading h2 span,
 .cta h2 span {
     color: var(--primary);
