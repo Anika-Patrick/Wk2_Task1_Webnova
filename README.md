@@ -47,7 +47,7 @@ Wk2_Task1_Webnova/
 ├── README.md
 └── DESIGN.md
 
-5. Setup Instructions:
+5. Setup Instructions: 
    
 S1: Clone the repository (in VS Code)
 git clone https://github.com/Anika-Patrick/Wk2_Task1_Webnova.git
