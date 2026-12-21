@@ -24,9 +24,17 @@ Live Server – Running and testing the website locally.
 
 4. Project Structure:
 
+## 4. Project Structure:
+
 Wk2_Task1_Webnova/
 │
 ├── assets/
+│
+├── screenshots/
+│   ├── 01-homepage.png
+│   ├── 02-about.png
+│   ├── 03-services.png
+│   └── 04-contact.png
 │
 ├── index.html
 ├── about.html
