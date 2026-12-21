@@ -66,5 +66,6 @@ Project: WEBNOVA – Ideas to Impact
 GitHub: Anika-Patrick
 
 7. Live Website:
+https://anika-patrick.github.io/Wk2_Task1_Webnova/
 
 Developed by Anika Patrick as a part of the Week2 WeIntern Assignment.
